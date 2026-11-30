@@ -110,7 +110,7 @@ https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/airspace-intelligence.com
 https://jobs.ashbyhq.com/jerry.ai
 https://jobs.ashbyhq.com/quo
-https://jobs.lever.co/jobgether
+# disabled (failed 3 runs): https://jobs.lever.co/jobgether
 https://jobs.lever.co/planettechnologies
 https://paypal.wd1.myworkdayjobs.com/jobs
 https://transunion.wd5.myworkdayjobs.com/transunion
