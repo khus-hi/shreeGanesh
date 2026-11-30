@@ -182,3 +182,9 @@ https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
 https://viatris.wd5.myworkdayjobs.com/external
 https://vwr.wd1.myworkdayjobs.com/avantorJobs
+https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
+https://boards.greenhouse.io/civisanalytics
+https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
+https://gsk.wd5.myworkdayjobs.com/GSKCareers
+https://sanofi.wd3.myworkdayjobs.com/sanoficareers
+https://solera.wd5.myworkdayjobs.com/Global_Career_Site
