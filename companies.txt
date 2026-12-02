@@ -193,8 +193,10 @@ https://boards.greenhouse.io/kaseya
 https://boards.greenhouse.io/monks
 https://boards.greenhouse.io/ocadogroup
 https://boards.greenhouse.io/specialtydentalbrands
-https://flutterbe.wd3.myworkdayjobs.com/FlutterInt_External
+# disabled (failed 3 runs): https://flutterbe.wd3.myworkdayjobs.com/FlutterInt_External
 https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
 https://tmhcc.wd108.myworkdayjobs.com/External
 https://tsys.wd1.myworkdayjobs.com/TSYS
 https://umusic.wd5.myworkdayjobs.com/umgus
+https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers
+https://boards.greenhouse.io/moloco
