@@ -137,7 +137,7 @@ https://jobs.lever.co/cimgroup
 https://jobs.lever.co/floqast
 https://jobs.lever.co/iheartjane
 https://jobs.lever.co/immuta
-https://mckesson.wd3.myworkdayjobs.com/External_Careers
+# disabled (failed 3 runs): https://mckesson.wd3.myworkdayjobs.com/External_Careers
 https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers
 https://amgen.wd1.myworkdayjobs.com/Careers
 https://boards.greenhouse.io/accenturefederalservices
