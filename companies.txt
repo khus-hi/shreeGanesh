@@ -54,7 +54,7 @@ https://jobs.lever.co/goodleap
 https://jobs.lever.co/prosper
 https://jobs.lever.co/tsmg
 https://jobs.lever.co/zoox
-https://mdlz.wd3.myworkdayjobs.com/External
+# disabled (failed 3 runs): https://mdlz.wd3.myworkdayjobs.com/External
 https://micron.wd1.myworkdayjobs.com/External
 https://oregon.wd5.myworkdayjobs.com/sor_external_career_site
 https://sralab.wd1.myworkdayjobs.com/SRAlabCareers
