@@ -186,7 +186,7 @@ https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/civisanalytics
 https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
 https://gsk.wd5.myworkdayjobs.com/GSKCareers
-https://sanofi.wd3.myworkdayjobs.com/sanoficareers
+# disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/sanoficareers
 https://solera.wd5.myworkdayjobs.com/Global_Career_Site
 https://boards.greenhouse.io/dlhcorporation
 https://boards.greenhouse.io/kaseya
