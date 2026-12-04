@@ -172,7 +172,7 @@ https://svb.wd5.myworkdayjobs.com/firstcitizensindia
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
 https://boards.greenhouse.io/globalizationpartners
 https://boards.greenhouse.io/studentprogram
-https://capitalone.wd12.myworkdayjobs.com/Capital_One
+# disabled (failed 3 runs): https://capitalone.wd12.myworkdayjobs.com/Capital_One
 https://hntb.wd5.myworkdayjobs.com/HNTB_Careers
 https://jobs.lever.co/veeva
 https://relx.wd3.myworkdayjobs.com/elsevierjobs
