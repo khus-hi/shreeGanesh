@@ -13,7 +13,7 @@ https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
 # disabled (failed 3 runs): https://target.wd5.myworkdayjobs.com/targetcareers
 # disabled (failed 3 runs): https://dell.wd1.myworkdayjobs.com/External
 https://disney.wd5.myworkdayjobs.com/disneycareer
-https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
+# disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
 https://statestreet.wd1.myworkdayjobs.com/Global
 https://modernatx.wd1.myworkdayjobs.com/M_tx
 
