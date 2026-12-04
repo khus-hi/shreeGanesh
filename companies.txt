@@ -84,7 +84,7 @@ https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 https://jobs.lever.co/includedhealth
 https://jobs.lever.co/miteksystems-2
 https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
-https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes
+# disabled (failed 3 runs): https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes
 https://boards.greenhouse.io/anthropic
 https://boards.greenhouse.io/astronicscorporation
 https://boards.greenhouse.io/boxinc
