@@ -167,7 +167,7 @@ https://wexinc.wd5.myworkdayjobs.com/WEXInc
 https://jobs.lever.co/AccentureConstruct
 https://mohegan.wd1.myworkdayjobs.com/mohegan
 https://nc.wd108.myworkdayjobs.com/NC_Careers
-https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies
+# disabled (failed 3 runs): https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies
 https://svb.wd5.myworkdayjobs.com/firstcitizensindia
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
 https://boards.greenhouse.io/globalizationpartners
