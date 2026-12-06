@@ -176,7 +176,7 @@ https://boards.greenhouse.io/studentprogram
 https://hntb.wd5.myworkdayjobs.com/HNTB_Careers
 https://jobs.lever.co/veeva
 https://relx.wd3.myworkdayjobs.com/elsevierjobs
-https://solenis.wd1.myworkdayjobs.com/Solenis
+# disabled (failed 3 runs): https://solenis.wd1.myworkdayjobs.com/Solenis
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
