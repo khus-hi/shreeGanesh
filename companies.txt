@@ -181,7 +181,7 @@ https://solenis.wd1.myworkdayjobs.com/Solenis
 # disabled (failed 3 runs): https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
 https://viatris.wd5.myworkdayjobs.com/external
-https://vwr.wd1.myworkdayjobs.com/avantorJobs
+# disabled (failed 3 runs): https://vwr.wd1.myworkdayjobs.com/avantorJobs
 https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/civisanalytics
 https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
