@@ -214,7 +214,7 @@ https://dukeenergy.wd1.myworkdayjobs.com/Search
 https://hysteryale.wd1.myworkdayjobs.com/Hyster-YaleCareers
 https://jobs.lever.co/gohighlevel
 https://premierinc.wd1.myworkdayjobs.com/External_Professional
-https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
+# disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
 https://boards.greenhouse.io/dataiku
 https://boards.greenhouse.io/pathrobotics
 https://boards.greenhouse.io/togetherai
