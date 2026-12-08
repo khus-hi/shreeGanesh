@@ -237,3 +237,4 @@ https://boards.greenhouse.io/careaccess
 https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers
 https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 # disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
+https://kansashealthsystem.wd1.myworkdayjobs.com/careers
