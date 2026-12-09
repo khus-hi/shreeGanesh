@@ -106,7 +106,7 @@ https://georgetown.wd1.myworkdayjobs.com/georgetown_admin_careers
 https://gnw.wd1.myworkdayjobs.com/GNW
 https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site
 https://huron.wd1.myworkdayjobs.com/huroncareers
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/airspace-intelligence.com
 https://jobs.ashbyhq.com/jerry.ai
 https://jobs.ashbyhq.com/quo
