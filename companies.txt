@@ -49,7 +49,7 @@ https://boards.greenhouse.io/nimblegravity
 https://boards.greenhouse.io/powerdigitalmarketing
 https://boards.greenhouse.io/sumologic
 https://edwards.wd5.myworkdayjobs.com/EdwardsCareers
-https://freshfields.wd3.myworkdayjobs.com/fbd_101
+# disabled (failed 3 runs): https://freshfields.wd3.myworkdayjobs.com/fbd_101
 https://jobs.lever.co/goodleap
 https://jobs.lever.co/prosper
 https://jobs.lever.co/tsmg
@@ -220,7 +220,7 @@ https://boards.greenhouse.io/pathrobotics
 https://boards.greenhouse.io/togetherai
 https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
 https://danaher.wd1.myworkdayjobs.com/DanaherJobs
-https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL
+# disabled (failed 3 runs): https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL
 https://jobs.lever.co/HDVI
 https://keybank.wd5.myworkdayjobs.com/External_Career_Site
 https://baltimorecity.wd1.myworkdayjobs.com/External
@@ -235,6 +235,6 @@ https://sidley.wd501.myworkdayjobs.com/US
 https://boards.greenhouse.io/careaccess
 # disabled (failed 3 runs): https://lilly.wd115.myworkdayjobs.com/LLY
 https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers
-https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
+# disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 # disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
 https://kansashealthsystem.wd1.myworkdayjobs.com/careers
