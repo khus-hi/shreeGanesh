@@ -80,7 +80,7 @@ https://guidehouse.wd1.myworkdayjobs.com/external
 https://jobs.ashbyhq.com/VectorSolutions
 https://jobs.ashbyhq.com/first-resonance
 https://jobs.lever.co/megaport
-https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
+# disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 https://jobs.lever.co/includedhealth
 https://jobs.lever.co/miteksystems-2
 # disabled (failed 3 runs): https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
