@@ -237,7 +237,7 @@ https://boards.greenhouse.io/careaccess
 https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers
 # disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 # disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
-https://kansashealthsystem.wd1.myworkdayjobs.com/careers
+# disabled (failed 3 runs): https://kansashealthsystem.wd1.myworkdayjobs.com/careers
 https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers
 https://boards.greenhouse.io/horizonindustrieslimited
 https://boards.greenhouse.io/langanengineeringandenvironmentalservicesllc
