@@ -14,7 +14,7 @@ https://adobe.wd5.myworkdayjobs.com/external_experienced
 # disabled (failed 3 runs): https://dell.wd1.myworkdayjobs.com/External
 https://disney.wd5.myworkdayjobs.com/disneycareer
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
-https://statestreet.wd1.myworkdayjobs.com/Global
+# disabled (failed 3 runs): https://statestreet.wd1.myworkdayjobs.com/Global
 https://modernatx.wd1.myworkdayjobs.com/M_tx
 
 # Greenhouse / Lever / Ashby boards (auto-discovery adds more)
@@ -34,7 +34,7 @@ https://jobs.lever.co/spotify
 https://jobs.ashbyhq.com/openai
 https://jobs.ashbyhq.com/notion
 https://jobs.ashbyhq.com/ramp
-https://archgroup.wd1.myworkdayjobs.com/Careers
+# disabled (failed 3 runs): https://archgroup.wd1.myworkdayjobs.com/Careers
 https://bah.wd1.myworkdayjobs.com/BAH_Jobs
 https://boards.greenhouse.io/air
 https://boards.greenhouse.io/americaninstitutesforresearch
@@ -213,7 +213,7 @@ https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial
 https://dukeenergy.wd1.myworkdayjobs.com/Search
 https://hysteryale.wd1.myworkdayjobs.com/Hyster-YaleCareers
 https://jobs.lever.co/gohighlevel
-https://premierinc.wd1.myworkdayjobs.com/External_Professional
+# disabled (failed 3 runs): https://premierinc.wd1.myworkdayjobs.com/External_Professional
 # disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
 https://boards.greenhouse.io/dataiku
 https://boards.greenhouse.io/pathrobotics
