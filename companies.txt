@@ -116,7 +116,7 @@ https://paypal.wd1.myworkdayjobs.com/jobs
 https://transunion.wd5.myworkdayjobs.com/transunion
 https://abbott.wd5.myworkdayjobs.com/abbottcareers2
 # disabled (failed 3 runs): https://armaninollp.wd1.myworkdayjobs.com/armanino
-https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
+# disabled (failed 3 runs): https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
 # disabled (failed 3 runs): https://boards.greenhouse.io/andurilindustries
 https://boards.greenhouse.io/denverbroncosteamllc
 https://boards.greenhouse.io/highnote
@@ -139,7 +139,7 @@ https://jobs.lever.co/iheartjane
 https://jobs.lever.co/immuta
 # disabled (failed 3 runs): https://mckesson.wd3.myworkdayjobs.com/External_Careers
 https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers
-https://amgen.wd1.myworkdayjobs.com/Careers
+# disabled (failed 3 runs): https://amgen.wd1.myworkdayjobs.com/Careers
 https://boards.greenhouse.io/accenturefederalservices
 https://boards.greenhouse.io/energage
 https://boards.greenhouse.io/icapitalnetwork
@@ -155,7 +155,7 @@ https://travelers.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
 # disabled (failed 3 runs): https://troweprice.wd5.myworkdayjobs.com/TRowePrice
 https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External
-https://aes.wd1.myworkdayjobs.com/AES_US
+# disabled (failed 3 runs): https://aes.wd1.myworkdayjobs.com/AES_US
 https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude
 # disabled (failed 3 runs): https://dowjones.wd1.myworkdayjobs.com/dow_jones_career
 # disabled (failed 3 runs): https://pnc.wd5.myworkdayjobs.com/External
