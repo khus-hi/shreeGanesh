@@ -115,7 +115,7 @@ https://jobs.lever.co/planettechnologies
 https://paypal.wd1.myworkdayjobs.com/jobs
 https://transunion.wd5.myworkdayjobs.com/transunion
 https://abbott.wd5.myworkdayjobs.com/abbottcareers2
-https://armaninollp.wd1.myworkdayjobs.com/armanino
+# disabled (failed 3 runs): https://armaninollp.wd1.myworkdayjobs.com/armanino
 https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
 # disabled (failed 3 runs): https://boards.greenhouse.io/andurilindustries
 https://boards.greenhouse.io/denverbroncosteamllc
