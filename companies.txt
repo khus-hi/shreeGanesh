@@ -130,7 +130,7 @@ https://boards.greenhouse.io/tebra
 https://boards.greenhouse.io/trueanomalyinc
 https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers
 https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers
-https://finra.wd1.myworkdayjobs.com/finra
+# disabled (failed 3 runs): https://finra.wd1.myworkdayjobs.com/finra
 https://jobs.ashbyhq.com/apollo-information-systems
 https://jobs.ashbyhq.com/iterable
 https://jobs.lever.co/cimgroup
