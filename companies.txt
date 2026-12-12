@@ -104,8 +104,8 @@ https://choicehotels.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://cna.wd1.myworkdayjobs.com/CNA_Careers
 https://georgetown.wd1.myworkdayjobs.com/georgetown_admin_careers
 https://gnw.wd1.myworkdayjobs.com/GNW
-https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site
-https://huron.wd1.myworkdayjobs.com/huroncareers
+# disabled (failed 3 runs): https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site
+# disabled (failed 3 runs): https://huron.wd1.myworkdayjobs.com/huroncareers
 # disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/airspace-intelligence.com
 https://jobs.ashbyhq.com/jerry.ai
@@ -222,7 +222,7 @@ https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
 # disabled (failed 3 runs): https://danaher.wd1.myworkdayjobs.com/DanaherJobs
 # disabled (failed 3 runs): https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL
 https://jobs.lever.co/HDVI
-https://keybank.wd5.myworkdayjobs.com/External_Career_Site
+# disabled (failed 3 runs): https://keybank.wd5.myworkdayjobs.com/External_Career_Site
 https://baltimorecity.wd1.myworkdayjobs.com/External
 https://boards.greenhouse.io/justanswer
 https://boards.greenhouse.io/metropolis
