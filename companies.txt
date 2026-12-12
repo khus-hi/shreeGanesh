@@ -76,7 +76,7 @@ https://jobs.lever.co/field-ai
 https://jobs.lever.co/quantum-health
 https://q2ebanking.wd5.myworkdayjobs.com/Q2
 # disabled (failed 3 runs): https://tamus.wd1.myworkdayjobs.com/TAMUS_External
-https://guidehouse.wd1.myworkdayjobs.com/external
+# disabled (failed 3 runs): https://guidehouse.wd1.myworkdayjobs.com/external
 https://jobs.ashbyhq.com/VectorSolutions
 https://jobs.ashbyhq.com/first-resonance
 https://jobs.lever.co/megaport
@@ -185,7 +185,7 @@ https://viatris.wd5.myworkdayjobs.com/external
 https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/civisanalytics
 # disabled (failed 3 runs): https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
-https://gsk.wd5.myworkdayjobs.com/GSKCareers
+# disabled (failed 3 runs): https://gsk.wd5.myworkdayjobs.com/GSKCareers
 # disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/sanoficareers
 # disabled (failed 3 runs): https://solera.wd5.myworkdayjobs.com/Global_Career_Site
 https://boards.greenhouse.io/dlhcorporation
