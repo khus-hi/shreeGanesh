@@ -223,7 +223,7 @@ https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
 # disabled (failed 3 runs): https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL
 https://jobs.lever.co/HDVI
 # disabled (failed 3 runs): https://keybank.wd5.myworkdayjobs.com/External_Career_Site
-https://baltimorecity.wd1.myworkdayjobs.com/External
+# disabled (failed 3 runs): https://baltimorecity.wd1.myworkdayjobs.com/External
 https://boards.greenhouse.io/justanswer
 https://boards.greenhouse.io/metropolis
 # disabled (failed 3 runs): https://conagrabrands.wd1.myworkdayjobs.com/es
