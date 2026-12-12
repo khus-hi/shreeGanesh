@@ -187,7 +187,7 @@ https://boards.greenhouse.io/civisanalytics
 # disabled (failed 3 runs): https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
 https://gsk.wd5.myworkdayjobs.com/GSKCareers
 # disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/sanoficareers
-https://solera.wd5.myworkdayjobs.com/Global_Career_Site
+# disabled (failed 3 runs): https://solera.wd5.myworkdayjobs.com/Global_Career_Site
 https://boards.greenhouse.io/dlhcorporation
 https://boards.greenhouse.io/kaseya
 https://boards.greenhouse.io/monks
@@ -210,7 +210,7 @@ https://wmg.wd1.myworkdayjobs.com/WMGUS
 https://barings.wd1.myworkdayjobs.com/Barings
 https://boards.greenhouse.io/figure
 https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial
-https://dukeenergy.wd1.myworkdayjobs.com/Search
+# disabled (failed 3 runs): https://dukeenergy.wd1.myworkdayjobs.com/Search
 https://hysteryale.wd1.myworkdayjobs.com/Hyster-YaleCareers
 https://jobs.lever.co/gohighlevel
 # disabled (failed 3 runs): https://premierinc.wd1.myworkdayjobs.com/External_Professional
