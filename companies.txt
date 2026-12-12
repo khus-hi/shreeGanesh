@@ -184,7 +184,7 @@ https://viatris.wd5.myworkdayjobs.com/external
 # disabled (failed 3 runs): https://vwr.wd1.myworkdayjobs.com/avantorJobs
 https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/civisanalytics
-https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
+# disabled (failed 3 runs): https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
 https://gsk.wd5.myworkdayjobs.com/GSKCareers
 # disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/sanoficareers
 https://solera.wd5.myworkdayjobs.com/Global_Career_Site
@@ -238,7 +238,7 @@ https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers
 # disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 # disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
 # disabled (failed 3 runs): https://kansashealthsystem.wd1.myworkdayjobs.com/careers
-https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers
+# disabled (failed 3 runs): https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers
 https://boards.greenhouse.io/horizonindustrieslimited
 https://boards.greenhouse.io/langanengineeringandenvironmentalservicesllc
 https://boards.greenhouse.io/purestorage
