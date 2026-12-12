@@ -152,7 +152,7 @@ https://jobs.ashbyhq.com/propel
 https://kyndryl.wd5.myworkdayjobs.com/kyndrylprofessionalcareers
 https://msd.wd5.myworkdayjobs.com/SearchJobs
 https://travelers.wd5.myworkdayjobs.com/External
-https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
+# disabled (failed 3 runs): https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
 # disabled (failed 3 runs): https://troweprice.wd5.myworkdayjobs.com/TRowePrice
 https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External
 https://aes.wd1.myworkdayjobs.com/AES_US
