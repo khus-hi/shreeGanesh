@@ -161,7 +161,7 @@ https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude
 # disabled (failed 3 runs): https://pnc.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://roberthalf.wd1.myworkdayjobs.com/protivitina
 https://selectmilk.wd12.myworkdayjobs.com/SelectMilkProducers
-https://vanguard.wd5.myworkdayjobs.com/vanguard_external
+# disabled (failed 3 runs): https://vanguard.wd5.myworkdayjobs.com/vanguard_external
 https://wexinc.wd5.myworkdayjobs.com/WEXInc
 # disabled (failed 3 runs): https://iberdrola.wd3.myworkdayjobs.com/es
 https://jobs.lever.co/AccentureConstruct
