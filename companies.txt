@@ -15,7 +15,7 @@ https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
 https://disney.wd5.myworkdayjobs.com/disneycareer
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
 # disabled (failed 3 runs): https://statestreet.wd1.myworkdayjobs.com/Global
-https://modernatx.wd1.myworkdayjobs.com/M_tx
+# disabled (failed 3 runs): https://modernatx.wd1.myworkdayjobs.com/M_tx
 
 # Greenhouse / Lever / Ashby boards (auto-discovery adds more)
 https://boards.greenhouse.io/airbnb
@@ -112,7 +112,7 @@ https://jobs.ashbyhq.com/jerry.ai
 https://jobs.ashbyhq.com/quo
 # disabled (failed 3 runs): https://jobs.lever.co/jobgether
 https://jobs.lever.co/planettechnologies
-https://paypal.wd1.myworkdayjobs.com/jobs
+# disabled (failed 3 runs): https://paypal.wd1.myworkdayjobs.com/jobs
 https://transunion.wd5.myworkdayjobs.com/transunion
 https://abbott.wd5.myworkdayjobs.com/abbottcareers2
 # disabled (failed 3 runs): https://armaninollp.wd1.myworkdayjobs.com/armanino
