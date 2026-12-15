@@ -182,7 +182,7 @@ https://jobs.lever.co/veeva
 # disabled (failed 3 runs): https://vhr-otsuka.wd1.myworkdayjobs.com/External
 https://viatris.wd5.myworkdayjobs.com/external
 # disabled (failed 3 runs): https://vwr.wd1.myworkdayjobs.com/avantorJobs
-https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
+# disabled (failed 3 runs): https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/civisanalytics
 # disabled (failed 3 runs): https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers
 # disabled (failed 3 runs): https://gsk.wd5.myworkdayjobs.com/GSKCareers
