@@ -162,10 +162,10 @@ https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude
 # disabled (failed 3 runs): https://roberthalf.wd1.myworkdayjobs.com/protivitina
 https://selectmilk.wd12.myworkdayjobs.com/SelectMilkProducers
 # disabled (failed 3 runs): https://vanguard.wd5.myworkdayjobs.com/vanguard_external
-https://wexinc.wd5.myworkdayjobs.com/WEXInc
+# disabled (failed 3 runs): https://wexinc.wd5.myworkdayjobs.com/WEXInc
 # disabled (failed 3 runs): https://iberdrola.wd3.myworkdayjobs.com/es
 https://jobs.lever.co/AccentureConstruct
-https://mohegan.wd1.myworkdayjobs.com/mohegan
+# disabled (failed 3 runs): https://mohegan.wd1.myworkdayjobs.com/mohegan
 https://nc.wd108.myworkdayjobs.com/NC_Careers
 # disabled (failed 3 runs): https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies
 https://svb.wd5.myworkdayjobs.com/firstcitizensindia
@@ -194,7 +194,7 @@ https://boards.greenhouse.io/monks
 https://boards.greenhouse.io/ocadogroup
 https://boards.greenhouse.io/specialtydentalbrands
 # disabled (failed 3 runs): https://flutterbe.wd3.myworkdayjobs.com/FlutterInt_External
-https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
+# disabled (failed 3 runs): https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
 https://tmhcc.wd108.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://tsys.wd1.myworkdayjobs.com/TSYS
 https://umusic.wd5.myworkdayjobs.com/umgus
