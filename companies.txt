@@ -61,7 +61,7 @@ https://oregon.wd5.myworkdayjobs.com/sor_external_career_site
 # disabled (failed 3 runs): https://utaustin.wd1.myworkdayjobs.com/utstaff
 https://workday.wd5.myworkdayjobs.com/Workday
 https://boards.greenhouse.io/sproutsocial
-https://cigna.wd5.myworkdayjobs.com/cignacareers
+# disabled (failed 3 runs): https://cigna.wd5.myworkdayjobs.com/cignacareers
 https://jobs.lever.co/fi
 https://jobs.lever.co/vestiairecollective
 https://boards.greenhouse.io/acuitymd
@@ -206,7 +206,7 @@ https://boards.greenhouse.io/modeloncology
 https://boards.greenhouse.io/twilio
 https://bridgestone.wd5.myworkdayjobs.com/External
 https://hagerty.wd5.myworkdayjobs.com/hagerty
-https://wmg.wd1.myworkdayjobs.com/WMGUS
+# disabled (failed 3 runs): https://wmg.wd1.myworkdayjobs.com/WMGUS
 https://barings.wd1.myworkdayjobs.com/Barings
 https://boards.greenhouse.io/figure
 https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial
