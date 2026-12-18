@@ -243,7 +243,7 @@ https://boards.greenhouse.io/horizonindustrieslimited
 https://boards.greenhouse.io/langanengineeringandenvironmentalservicesllc
 https://boards.greenhouse.io/purestorage
 https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career
-https://philips.wd3.myworkdayjobs.com/jobs-and-careers
+# disabled (failed 3 runs): https://philips.wd3.myworkdayjobs.com/jobs-and-careers
 https://bigcommerce.wd12.myworkdayjobs.com/commerce
 https://boards.greenhouse.io/6sense
 https://boards.greenhouse.io/earnin
