@@ -294,7 +294,7 @@ https://jobs.lever.co/tendo
 https://jobs.lever.co/tx-inc.com
 https://jobs.lever.co/woven-by-toyota
 https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
-https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE
+# disabled (failed 3 runs): https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE
 https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
 https://shipt.wd1.myworkdayjobs.com/Shipt_External
 https://transamerica.wd5.myworkdayjobs.com/US
