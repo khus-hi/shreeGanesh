@@ -98,7 +98,7 @@ https://boards.greenhouse.io/sigmacomputing
 https://boards.greenhouse.io/stratacareers
 https://boards.greenhouse.io/toast
 https://boards.greenhouse.io/vardaspace
-https://carlyle.wd1.myworkdayjobs.com/carlyle
+# disabled (failed 3 runs): https://carlyle.wd1.myworkdayjobs.com/carlyle
 https://chevron.wd5.myworkdayjobs.com/jobs
 # disabled (failed 3 runs): https://choicehotels.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://cna.wd1.myworkdayjobs.com/CNA_Careers
