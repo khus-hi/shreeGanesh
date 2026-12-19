@@ -218,7 +218,7 @@ https://jobs.lever.co/gohighlevel
 https://boards.greenhouse.io/dataiku
 https://boards.greenhouse.io/pathrobotics
 https://boards.greenhouse.io/togetherai
-https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
+# disabled (failed 3 runs): https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
 # disabled (failed 3 runs): https://danaher.wd1.myworkdayjobs.com/DanaherJobs
 # disabled (failed 3 runs): https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL
 https://jobs.lever.co/HDVI
