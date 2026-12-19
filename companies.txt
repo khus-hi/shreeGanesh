@@ -129,7 +129,7 @@ https://boards.greenhouse.io/sitimecorporation
 https://boards.greenhouse.io/tebra
 https://boards.greenhouse.io/trueanomalyinc
 https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers
-https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers
+# disabled (failed 3 runs): https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers
 # disabled (failed 3 runs): https://finra.wd1.myworkdayjobs.com/finra
 https://jobs.ashbyhq.com/apollo-information-systems
 https://jobs.ashbyhq.com/iterable
@@ -266,7 +266,7 @@ https://capitalone.wd12.myworkdayjobs.com/Capital_One
 https://fhlbatl.wd1.myworkdayjobs.com/fhlbatl
 https://guidehouse.wd1.myworkdayjobs.com/External
 https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/anrok
 https://jobs.ashbyhq.com/arcadeai
 https://jobs.ashbyhq.com/assured
@@ -312,8 +312,8 @@ https://boards.greenhouse.io/relaygraduateschoolofeducation
 https://boards.greenhouse.io/stanley1913-us
 https://draftkings.wd1.myworkdayjobs.com/DraftKings
 https://jobs.lever.co/protective
-https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs
-https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal
+# disabled (failed 3 runs): https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs
+# disabled (failed 3 runs): https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal
 https://ptc.wd1.myworkdayjobs.com/PTC
-https://sanofi.wd3.myworkdayjobs.com/sanoficareers
+# disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/sanoficareers
 https://statestreet.wd1.myworkdayjobs.com/eQuest
