@@ -114,7 +114,7 @@ https://jobs.ashbyhq.com/quo
 https://jobs.lever.co/planettechnologies
 # disabled (failed 3 runs): https://paypal.wd1.myworkdayjobs.com/jobs
 # disabled (failed 3 runs): https://transunion.wd5.myworkdayjobs.com/transunion
-https://abbott.wd5.myworkdayjobs.com/abbottcareers2
+# disabled (failed 3 runs): https://abbott.wd5.myworkdayjobs.com/abbottcareers2
 # disabled (failed 3 runs): https://armaninollp.wd1.myworkdayjobs.com/armanino
 # disabled (failed 3 runs): https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
 # disabled (failed 3 runs): https://boards.greenhouse.io/andurilindustries
@@ -150,11 +150,11 @@ https://boards.greenhouse.io/onxmaps
 # disabled (failed 3 runs): https://fiserv.wd5.myworkdayjobs.com/EXT
 https://jobs.ashbyhq.com/propel
 https://kyndryl.wd5.myworkdayjobs.com/kyndrylprofessionalcareers
-https://msd.wd5.myworkdayjobs.com/SearchJobs
+# disabled (failed 3 runs): https://msd.wd5.myworkdayjobs.com/SearchJobs
 # disabled (failed 3 runs): https://travelers.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
 # disabled (failed 3 runs): https://troweprice.wd5.myworkdayjobs.com/TRowePrice
-https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External
+# disabled (failed 3 runs): https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External
 # disabled (failed 3 runs): https://aes.wd1.myworkdayjobs.com/AES_US
 https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude
 # disabled (failed 3 runs): https://dowjones.wd1.myworkdayjobs.com/dow_jones_career
