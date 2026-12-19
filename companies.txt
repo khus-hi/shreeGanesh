@@ -211,7 +211,7 @@ https://barings.wd1.myworkdayjobs.com/Barings
 https://boards.greenhouse.io/figure
 https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial
 # disabled (failed 3 runs): https://dukeenergy.wd1.myworkdayjobs.com/Search
-https://hysteryale.wd1.myworkdayjobs.com/Hyster-YaleCareers
+# disabled (failed 3 runs): https://hysteryale.wd1.myworkdayjobs.com/Hyster-YaleCareers
 https://jobs.lever.co/gohighlevel
 # disabled (failed 3 runs): https://premierinc.wd1.myworkdayjobs.com/External_Professional
 # disabled (failed 3 runs): https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth
