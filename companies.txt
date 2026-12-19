@@ -259,7 +259,7 @@ https://boards.greenhouse.io/okx
 https://boards.greenhouse.io/prove
 https://boards.greenhouse.io/via
 https://boards.greenhouse.io/zetaglobal
-https://cambiumlearning.wd1.myworkdayjobs.com/camb
+# disabled (failed 3 runs): https://cambiumlearning.wd1.myworkdayjobs.com/camb
 https://capitalone.wd12.myworkdayjobs.com/Capital_One
 # disabled (failed 3 runs): https://crateandbarrel.wd1.myworkdayjobs.com/cbh
 https://danaher.wd1.myworkdayjobs.com/DanaherJobs
