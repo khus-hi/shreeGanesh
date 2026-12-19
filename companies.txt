@@ -156,7 +156,7 @@ https://jobs.ashbyhq.com/propel
 # disabled (failed 3 runs): https://troweprice.wd5.myworkdayjobs.com/TRowePrice
 # disabled (failed 3 runs): https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External
 # disabled (failed 3 runs): https://aes.wd1.myworkdayjobs.com/AES_US
-https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude
+# disabled (failed 3 runs): https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude
 # disabled (failed 3 runs): https://dowjones.wd1.myworkdayjobs.com/dow_jones_career
 # disabled (failed 3 runs): https://pnc.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://roberthalf.wd1.myworkdayjobs.com/protivitina
@@ -197,7 +197,7 @@ https://boards.greenhouse.io/specialtydentalbrands
 # disabled (failed 3 runs): https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
 https://tmhcc.wd108.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://tsys.wd1.myworkdayjobs.com/TSYS
-https://umusic.wd5.myworkdayjobs.com/umgus
+# disabled (failed 3 runs): https://umusic.wd5.myworkdayjobs.com/umgus
 # disabled (failed 3 runs): https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers
 https://boards.greenhouse.io/moloco
 https://boards.greenhouse.io/checkr
