@@ -103,7 +103,7 @@ https://chevron.wd5.myworkdayjobs.com/jobs
 # disabled (failed 3 runs): https://choicehotels.wd5.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://cna.wd1.myworkdayjobs.com/CNA_Careers
 # disabled (failed 3 runs): https://georgetown.wd1.myworkdayjobs.com/georgetown_admin_careers
-https://gnw.wd1.myworkdayjobs.com/GNW
+# disabled (failed 3 runs): https://gnw.wd1.myworkdayjobs.com/GNW
 # disabled (failed 3 runs): https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site
 # disabled (failed 3 runs): https://huron.wd1.myworkdayjobs.com/huroncareers
 # disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
