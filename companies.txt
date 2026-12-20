@@ -341,5 +341,5 @@ https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
 https://magna.wd3.myworkdayjobs.com/Magna
 https://meredith.wd5.myworkdayjobs.com/EXT
 https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
-https://wf.wd1.myworkdayjobs.com/WellsFargoJobs
+# disabled (failed 3 runs): https://wf.wd1.myworkdayjobs.com/WellsFargoJobs
 https://xcelenergy.wd1.myworkdayjobs.com/External
