@@ -56,7 +56,7 @@ https://jobs.lever.co/prosper
 https://jobs.lever.co/zoox
 # disabled (failed 3 runs): https://mdlz.wd3.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://micron.wd1.myworkdayjobs.com/External
-https://oregon.wd5.myworkdayjobs.com/sor_external_career_site
+# disabled (failed 3 runs): https://oregon.wd5.myworkdayjobs.com/sor_external_career_site
 # disabled (failed 3 runs): https://sralab.wd1.myworkdayjobs.com/SRAlabCareers
 # disabled (failed 3 runs): https://utaustin.wd1.myworkdayjobs.com/utstaff
 # disabled (failed 3 runs): https://workday.wd5.myworkdayjobs.com/Workday
