@@ -299,7 +299,7 @@ https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://shipt.wd1.myworkdayjobs.com/Shipt_External
 https://transamerica.wd5.myworkdayjobs.com/US
 https://turo.wd12.myworkdayjobs.com/Turo_careers
-https://vibrant.wd5.myworkdayjobs.com/VEH_EXTERNAL_CAREER_SITE
+# disabled (failed 3 runs): https://vibrant.wd5.myworkdayjobs.com/VEH_EXTERNAL_CAREER_SITE
 # disabled (failed 3 runs): https://visa.wd5.myworkdayjobs.com/Visa
 # disabled (failed 3 runs): https://aritzia.wd3.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://bcbst.wd1.myworkdayjobs.com/External
