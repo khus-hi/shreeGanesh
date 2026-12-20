@@ -317,3 +317,29 @@ https://jobs.lever.co/protective
 # disabled (failed 3 runs): https://ptc.wd1.myworkdayjobs.com/PTC
 # disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/sanoficareers
 # disabled (failed 3 runs): https://statestreet.wd1.myworkdayjobs.com/eQuest
+https://boards.greenhouse.io/energyhub
+https://boards.greenhouse.io/maymobility
+https://boards.greenhouse.io/personalizedbeautydiscoveryincdbaipsy
+https://boards.greenhouse.io/shipstationglobal
+https://boards.greenhouse.io/t2earlycareers
+https://comcast.wd115.myworkdayjobs.com/Comcast_Careers
+https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance
+https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
+https://fractal.wd1.myworkdayjobs.com/Careers
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
+https://greystar.wd1.myworkdayjobs.com/Campus
+https://investpsp.wd3.myworkdayjobs.com/psp_careers
+https://jobs.ashbyhq.com/GetYourGuide
+https://jobs.ashbyhq.com/conveo
+https://jobs.ashbyhq.com/headway
+https://jobs.ashbyhq.com/pearlhealth
+https://jobs.ashbyhq.com/plaid
+https://jobs.ashbyhq.com/socure
+https://jobs.ashbyhq.com/uncovr
+https://jobs.lever.co/alimentiv-2
+https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
+https://magna.wd3.myworkdayjobs.com/Magna
+https://meredith.wd5.myworkdayjobs.com/EXT
+https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
+https://wf.wd1.myworkdayjobs.com/WellsFargoJobs
+https://xcelenergy.wd1.myworkdayjobs.com/External
