@@ -343,3 +343,30 @@ https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
 https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://wf.wd1.myworkdayjobs.com/WellsFargoJobs
 # disabled (failed 3 runs): https://xcelenergy.wd1.myworkdayjobs.com/External
+https://amat.wd1.myworkdayjobs.com/External
+https://boards.greenhouse.io/coherehealth
+https://boards.greenhouse.io/merceradvisors
+https://boards.greenhouse.io/mirakllabs
+https://boards.greenhouse.io/spacex
+https://boards.greenhouse.io/systemstechnologyresearch
+https://boards.greenhouse.io/zyngacareers
+https://draftkings.wd1.myworkdayjobs.com/DraftKings
+https://jll.wd1.myworkdayjobs.com/jllcareers
+https://jobs.ashbyhq.com/aevius
+https://jobs.ashbyhq.com/counsel
+https://jobs.ashbyhq.com/criticalmaterialsgroup
+https://jobs.ashbyhq.com/fluidstack
+https://jobs.ashbyhq.com/geode-capital
+https://jobs.ashbyhq.com/hopper
+https://jobs.ashbyhq.com/lovable
+https://jobs.ashbyhq.com/paddle
+https://jobs.ashbyhq.com/quantexa
+https://jobs.ashbyhq.com/whoop
+https://jobs.lever.co/CesiumAstro
+https://jobs.lever.co/runlaminar
+https://livenation.wd503.myworkdayjobs.com/lnexternalsite
+https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs
+https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal
+https://ptc.wd1.myworkdayjobs.com/PTC
+https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
+https://wellington.wd5.myworkdayjobs.com/external
