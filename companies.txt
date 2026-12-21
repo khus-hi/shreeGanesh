@@ -351,7 +351,7 @@ https://boards.greenhouse.io/spacex
 https://boards.greenhouse.io/systemstechnologyresearch
 https://boards.greenhouse.io/zyngacareers
 https://draftkings.wd1.myworkdayjobs.com/DraftKings
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/aevius
 https://jobs.ashbyhq.com/counsel
 https://jobs.ashbyhq.com/criticalmaterialsgroup
