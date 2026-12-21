@@ -343,7 +343,7 @@ https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
 https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://wf.wd1.myworkdayjobs.com/WellsFargoJobs
 # disabled (failed 3 runs): https://xcelenergy.wd1.myworkdayjobs.com/External
-https://amat.wd1.myworkdayjobs.com/External
+# disabled (failed 3 runs): https://amat.wd1.myworkdayjobs.com/External
 https://boards.greenhouse.io/coherehealth
 https://boards.greenhouse.io/merceradvisors
 https://boards.greenhouse.io/mirakllabs
