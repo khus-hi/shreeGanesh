@@ -370,3 +370,27 @@ https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal
 # disabled (failed 3 runs): https://ptc.wd1.myworkdayjobs.com/PTC
 https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
 # disabled (failed 3 runs): https://wellington.wd5.myworkdayjobs.com/external
+https://accenture.wd103.myworkdayjobs.com/AccentureCareers
+https://allstate.wd5.myworkdayjobs.com/allstate_careers
+https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
+https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
+https://boards.greenhouse.io/anteristech
+https://boards.greenhouse.io/bluestone
+https://boards.greenhouse.io/divcowest
+https://boards.greenhouse.io/elitetechnology
+https://boards.greenhouse.io/fashionnova
+https://boards.greenhouse.io/la28careers
+https://boards.greenhouse.io/outlookamusements
+https://boards.greenhouse.io/tactilemedical
+https://boards.greenhouse.io/wikimedia
+https://cooley.wd1.myworkdayjobs.com/Innovation
+https://jll.wd1.myworkdayjobs.com/jllcareers
+https://jobs.ashbyhq.com/Perk
+https://jobs.ashbyhq.com/airwallex
+https://jobs.ashbyhq.com/cantina
+https://jobs.ashbyhq.com/current-advisors
+https://jobs.ashbyhq.com/easyllama.com
+https://jobs.ashbyhq.com/shield
+https://jobs.ashbyhq.com/wellth
+https://jobs.lever.co/dnb
+https://jobs.lever.co/getwingapp
