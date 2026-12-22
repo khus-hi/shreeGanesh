@@ -340,7 +340,7 @@ https://jobs.lever.co/alimentiv-2
 https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
 # disabled (failed 3 runs): https://magna.wd3.myworkdayjobs.com/Magna
 # disabled (failed 3 runs): https://meredith.wd5.myworkdayjobs.com/EXT
-https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
+# disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://wf.wd1.myworkdayjobs.com/WellsFargoJobs
 # disabled (failed 3 runs): https://xcelenergy.wd1.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://amat.wd1.myworkdayjobs.com/External
