@@ -384,7 +384,7 @@ https://boards.greenhouse.io/outlookamusements
 https://boards.greenhouse.io/tactilemedical
 https://boards.greenhouse.io/wikimedia
 https://cooley.wd1.myworkdayjobs.com/Innovation
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/Perk
 https://jobs.ashbyhq.com/airwallex
 https://jobs.ashbyhq.com/cantina
