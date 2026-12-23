@@ -227,7 +227,7 @@ https://jobs.lever.co/HDVI
 https://boards.greenhouse.io/justanswer
 https://boards.greenhouse.io/metropolis
 # disabled (failed 3 runs): https://conagrabrands.wd1.myworkdayjobs.com/es
-https://countryfinancial.wd5.myworkdayjobs.com/COUNTRYCorporateExternal
+# disabled (failed 3 runs): https://countryfinancial.wd5.myworkdayjobs.com/COUNTRYCorporateExternal
 # disabled (failed 3 runs): https://dover.wd103.myworkdayjobs.com/dover
 https://jobs.ashbyhq.com/par%20technology
 # disabled (failed 3 runs): https://motorolasolutions.wd5.myworkdayjobs.com/Careers
