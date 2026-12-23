@@ -395,7 +395,7 @@ https://jobs.ashbyhq.com/wellth
 https://jobs.lever.co/dnb
 https://jobs.lever.co/getwingapp
 # disabled (failed 3 runs): https://bah.wd1.myworkdayjobs.com/BAH_Jobs
-https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
+# disabled (failed 3 runs): https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers
 # disabled (failed 3 runs): https://illumina.wd1.myworkdayjobs.com/illumina-careers
 https://jobs.ashbyhq.com/appfolio
