@@ -397,7 +397,7 @@ https://jobs.lever.co/getwingapp
 https://bah.wd1.myworkdayjobs.com/BAH_Jobs
 https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers
-https://illumina.wd1.myworkdayjobs.com/illumina-careers
+# disabled (failed 3 runs): https://illumina.wd1.myworkdayjobs.com/illumina-careers
 https://jobs.ashbyhq.com/appfolio
 https://jobs.ashbyhq.com/quindar
 https://jobs.ashbyhq.com/trulioo
