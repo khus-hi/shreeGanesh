@@ -326,7 +326,7 @@ https://boards.greenhouse.io/t2earlycareers
 https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
 https://fractal.wd1.myworkdayjobs.com/Careers
-https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
+# disabled (failed 3 runs): https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
 https://greystar.wd1.myworkdayjobs.com/Campus
 # disabled (failed 3 runs): https://investpsp.wd3.myworkdayjobs.com/psp_careers
 https://jobs.ashbyhq.com/GetYourGuide
