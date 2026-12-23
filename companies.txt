@@ -263,7 +263,7 @@ https://boards.greenhouse.io/zetaglobal
 https://capitalone.wd12.myworkdayjobs.com/Capital_One
 # disabled (failed 3 runs): https://crateandbarrel.wd1.myworkdayjobs.com/cbh
 # disabled (failed 3 runs): https://danaher.wd1.myworkdayjobs.com/DanaherJobs
-https://fhlbatl.wd1.myworkdayjobs.com/fhlbatl
+# disabled (failed 3 runs): https://fhlbatl.wd1.myworkdayjobs.com/fhlbatl
 # disabled (failed 3 runs): https://guidehouse.wd1.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
 # disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
