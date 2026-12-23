@@ -323,7 +323,7 @@ https://boards.greenhouse.io/personalizedbeautydiscoveryincdbaipsy
 https://boards.greenhouse.io/shipstationglobal
 https://boards.greenhouse.io/t2earlycareers
 # disabled (failed 3 runs): https://comcast.wd115.myworkdayjobs.com/Comcast_Careers
-https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance
+# disabled (failed 3 runs): https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
 https://fractal.wd1.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
@@ -371,7 +371,7 @@ https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs
 https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
 # disabled (failed 3 runs): https://wellington.wd5.myworkdayjobs.com/external
 https://accenture.wd103.myworkdayjobs.com/AccentureCareers
-https://allstate.wd5.myworkdayjobs.com/allstate_careers
+# disabled (failed 3 runs): https://allstate.wd5.myworkdayjobs.com/allstate_careers
 # disabled (failed 3 runs): https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
 https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
 https://boards.greenhouse.io/anteristech
@@ -394,7 +394,7 @@ https://jobs.ashbyhq.com/shield
 https://jobs.ashbyhq.com/wellth
 https://jobs.lever.co/dnb
 https://jobs.lever.co/getwingapp
-https://bah.wd1.myworkdayjobs.com/BAH_Jobs
+# disabled (failed 3 runs): https://bah.wd1.myworkdayjobs.com/BAH_Jobs
 https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers
 # disabled (failed 3 runs): https://illumina.wd1.myworkdayjobs.com/illumina-careers
