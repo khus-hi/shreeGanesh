@@ -402,4 +402,4 @@ https://jobs.ashbyhq.com/appfolio
 https://jobs.ashbyhq.com/quindar
 https://jobs.ashbyhq.com/trulioo
 https://sgadental.wd5.myworkdayjobs.com/Careers
-https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
+# disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
