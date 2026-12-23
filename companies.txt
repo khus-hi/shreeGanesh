@@ -372,7 +372,7 @@ https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
 # disabled (failed 3 runs): https://wellington.wd5.myworkdayjobs.com/external
 https://accenture.wd103.myworkdayjobs.com/AccentureCareers
 https://allstate.wd5.myworkdayjobs.com/allstate_careers
-https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
+# disabled (failed 3 runs): https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
 https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
 https://boards.greenhouse.io/anteristech
 https://boards.greenhouse.io/bluestone
