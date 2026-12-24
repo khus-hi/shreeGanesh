@@ -325,7 +325,7 @@ https://boards.greenhouse.io/t2earlycareers
 # disabled (failed 3 runs): https://comcast.wd115.myworkdayjobs.com/Comcast_Careers
 # disabled (failed 3 runs): https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
-https://fractal.wd1.myworkdayjobs.com/Careers
+# disabled (failed 3 runs): https://fractal.wd1.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
 https://greystar.wd1.myworkdayjobs.com/Campus
 # disabled (failed 3 runs): https://investpsp.wd3.myworkdayjobs.com/psp_careers
@@ -403,7 +403,7 @@ https://jobs.ashbyhq.com/quindar
 https://jobs.ashbyhq.com/trulioo
 https://sgadental.wd5.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
-https://bakertilly.wd5.myworkdayjobs.com/BTCareers
+# disabled (failed 3 runs): https://bakertilly.wd5.myworkdayjobs.com/BTCareers
 https://boards.greenhouse.io/bpcs
 https://boards.greenhouse.io/braze
 https://boards.greenhouse.io/fictiv
