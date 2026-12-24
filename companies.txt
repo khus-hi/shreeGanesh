@@ -423,6 +423,6 @@ https://jobs.ashbyhq.com/g2
 https://jobs.ashbyhq.com/it%20labs
 https://jobs.lever.co/aledade
 https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
-https://versant.wd115.myworkdayjobs.com/careers-versantmedia
+# disabled (failed 3 runs): https://versant.wd115.myworkdayjobs.com/careers-versantmedia
 https://wawa.wd1.myworkdayjobs.com/careers
 https://wk.wd3.myworkdayjobs.com/External
