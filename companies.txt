@@ -401,7 +401,7 @@ https://jobs.lever.co/getwingapp
 https://jobs.ashbyhq.com/appfolio
 https://jobs.ashbyhq.com/quindar
 https://jobs.ashbyhq.com/trulioo
-https://sgadental.wd5.myworkdayjobs.com/Careers
+# disabled (failed 3 runs): https://sgadental.wd5.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://bakertilly.wd5.myworkdayjobs.com/BTCareers
 https://boards.greenhouse.io/bpcs
@@ -424,5 +424,5 @@ https://jobs.ashbyhq.com/it%20labs
 https://jobs.lever.co/aledade
 # disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://versant.wd115.myworkdayjobs.com/careers-versantmedia
-https://wawa.wd1.myworkdayjobs.com/careers
+# disabled (failed 3 runs): https://wawa.wd1.myworkdayjobs.com/careers
 https://wk.wd3.myworkdayjobs.com/External
