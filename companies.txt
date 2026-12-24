@@ -383,7 +383,7 @@ https://boards.greenhouse.io/la28careers
 https://boards.greenhouse.io/outlookamusements
 https://boards.greenhouse.io/tactilemedical
 https://boards.greenhouse.io/wikimedia
-https://cooley.wd1.myworkdayjobs.com/Innovation
+# disabled (failed 3 runs): https://cooley.wd1.myworkdayjobs.com/Innovation
 # disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/Perk
 https://jobs.ashbyhq.com/airwallex
