@@ -431,7 +431,7 @@ https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/awetomaton
 https://boards.greenhouse.io/radaranalytics
 https://boards.greenhouse.io/trace3
-https://caa.wd1.myworkdayjobs.com/Careers
+# disabled (failed 3 runs): https://caa.wd1.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://finra.wd1.myworkdayjobs.com/FINRA
 https://jobs.ashbyhq.com/ashby
 https://jobs.ashbyhq.com/workhuman
