@@ -427,7 +427,7 @@ https://jobs.lever.co/aledade
 # disabled (failed 3 runs): https://wawa.wd1.myworkdayjobs.com/careers
 https://wk.wd3.myworkdayjobs.com/External
 https://allegion.wd5.myworkdayjobs.com/careers
-https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
+# disabled (failed 3 runs): https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/awetomaton
 https://boards.greenhouse.io/radaranalytics
 https://boards.greenhouse.io/trace3
