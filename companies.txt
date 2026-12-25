@@ -418,7 +418,7 @@ https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers
 https://guidehouse.wd1.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site
 # disabled (failed 3 runs): https://huron.wd1.myworkdayjobs.com/huroncareers
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/g2
 https://jobs.ashbyhq.com/it%20labs
 https://jobs.lever.co/aledade
