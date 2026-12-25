@@ -204,7 +204,7 @@ https://boards.greenhouse.io/checkr
 https://boards.greenhouse.io/kasa
 https://boards.greenhouse.io/modeloncology
 https://boards.greenhouse.io/twilio
-https://bridgestone.wd5.myworkdayjobs.com/External
+# disabled (failed 3 runs): https://bridgestone.wd5.myworkdayjobs.com/External
 https://hagerty.wd5.myworkdayjobs.com/hagerty
 # disabled (failed 3 runs): https://wmg.wd1.myworkdayjobs.com/WMGUS
 # disabled (failed 3 runs): https://barings.wd1.myworkdayjobs.com/Barings
