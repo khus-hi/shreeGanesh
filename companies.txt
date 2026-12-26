@@ -420,7 +420,7 @@ https://guidehouse.wd1.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://huron.wd1.myworkdayjobs.com/huroncareers
 # disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.ashbyhq.com/g2
-https://jobs.ashbyhq.com/it%20labs
+# disabled (failed 3 runs): https://jobs.ashbyhq.com/it%20labs
 https://jobs.lever.co/aledade
 # disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://versant.wd115.myworkdayjobs.com/careers-versantmedia
