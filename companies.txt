@@ -12,7 +12,7 @@
 # disabled (failed 3 runs): https://intel.wd1.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://target.wd5.myworkdayjobs.com/targetcareers
 # disabled (failed 3 runs): https://dell.wd1.myworkdayjobs.com/External
-https://disney.wd5.myworkdayjobs.com/disneycareer
+# disabled (failed 3 runs): https://disney.wd5.myworkdayjobs.com/disneycareer
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
 # disabled (failed 3 runs): https://statestreet.wd1.myworkdayjobs.com/Global
 # disabled (failed 3 runs): https://modernatx.wd1.myworkdayjobs.com/M_tx
@@ -205,7 +205,7 @@ https://boards.greenhouse.io/kasa
 https://boards.greenhouse.io/modeloncology
 https://boards.greenhouse.io/twilio
 # disabled (failed 3 runs): https://bridgestone.wd5.myworkdayjobs.com/External
-https://hagerty.wd5.myworkdayjobs.com/hagerty
+# disabled (failed 3 runs): https://hagerty.wd5.myworkdayjobs.com/hagerty
 # disabled (failed 3 runs): https://wmg.wd1.myworkdayjobs.com/WMGUS
 # disabled (failed 3 runs): https://barings.wd1.myworkdayjobs.com/Barings
 https://boards.greenhouse.io/figure
@@ -327,7 +327,7 @@ https://boards.greenhouse.io/t2earlycareers
 # disabled (failed 3 runs): https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers
 # disabled (failed 3 runs): https://fractal.wd1.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
-https://greystar.wd1.myworkdayjobs.com/Campus
+# disabled (failed 3 runs): https://greystar.wd1.myworkdayjobs.com/Campus
 # disabled (failed 3 runs): https://investpsp.wd3.myworkdayjobs.com/psp_careers
 https://jobs.ashbyhq.com/GetYourGuide
 https://jobs.ashbyhq.com/conveo
@@ -337,7 +337,7 @@ https://jobs.ashbyhq.com/plaid
 https://jobs.ashbyhq.com/socure
 https://jobs.ashbyhq.com/uncovr
 https://jobs.lever.co/alimentiv-2
-https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
+# disabled (failed 3 runs): https://lindenwood.wd1.myworkdayjobs.com/CareerOpportunities
 # disabled (failed 3 runs): https://magna.wd3.myworkdayjobs.com/Magna
 # disabled (failed 3 runs): https://meredith.wd5.myworkdayjobs.com/EXT
 # disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
@@ -443,6 +443,6 @@ https://boards.greenhouse.io/accordion
 https://coke.wd1.myworkdayjobs.com/coca-cola-careers
 https://finastra.wd3.myworkdayjobs.com/FINC
 https://hcsc.wd1.myworkdayjobs.com/HCSC_External
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.lever.co/beyondmenu
-https://waystar.wd1.myworkdayjobs.com/Waystar
+# disabled (failed 3 runs): https://waystar.wd1.myworkdayjobs.com/Waystar
