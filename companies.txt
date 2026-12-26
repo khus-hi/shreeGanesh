@@ -365,12 +365,12 @@ https://jobs.ashbyhq.com/whoop
 https://jobs.lever.co/CesiumAstro
 https://jobs.lever.co/runlaminar
 https://livenation.wd503.myworkdayjobs.com/lnexternalsite
-https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs
+# disabled (failed 3 runs): https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs
 # disabled (failed 3 runs): https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal
 # disabled (failed 3 runs): https://ptc.wd1.myworkdayjobs.com/PTC
-https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
+# disabled (failed 3 runs): https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
 # disabled (failed 3 runs): https://wellington.wd5.myworkdayjobs.com/external
-https://accenture.wd103.myworkdayjobs.com/AccentureCareers
+# disabled (failed 3 runs): https://accenture.wd103.myworkdayjobs.com/AccentureCareers
 # disabled (failed 3 runs): https://allstate.wd5.myworkdayjobs.com/allstate_careers
 # disabled (failed 3 runs): https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
 # disabled (failed 3 runs): https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
@@ -441,7 +441,7 @@ https://jobs.lever.co/mcaconnect
 # disabled (failed 3 runs): https://bah.wd1.myworkdayjobs.com/BAH_Jobs
 https://boards.greenhouse.io/accordion
 # disabled (failed 3 runs): https://coke.wd1.myworkdayjobs.com/coca-cola-careers
-https://finastra.wd3.myworkdayjobs.com/FINC
+# disabled (failed 3 runs): https://finastra.wd3.myworkdayjobs.com/FINC
 # disabled (failed 3 runs): https://hcsc.wd1.myworkdayjobs.com/HCSC_External
 # disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 https://jobs.lever.co/beyondmenu
