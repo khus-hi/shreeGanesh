@@ -425,7 +425,7 @@ https://jobs.lever.co/aledade
 # disabled (failed 3 runs): https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 # disabled (failed 3 runs): https://versant.wd115.myworkdayjobs.com/careers-versantmedia
 # disabled (failed 3 runs): https://wawa.wd1.myworkdayjobs.com/careers
-https://wk.wd3.myworkdayjobs.com/External
+# disabled (failed 3 runs): https://wk.wd3.myworkdayjobs.com/External
 # disabled (failed 3 runs): https://allegion.wd5.myworkdayjobs.com/careers
 # disabled (failed 3 runs): https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC
 https://boards.greenhouse.io/awetomaton
