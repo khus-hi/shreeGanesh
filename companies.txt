@@ -454,7 +454,7 @@ https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers
 https://holmanautogroup.wd1.myworkdayjobs.com/HolmanEnterprisesCareers
 https://huntsman.wd1.myworkdayjobs.com/Huntsman
 https://integritymarketing.wd1.myworkdayjobs.com/Integrity
-https://jll.wd1.myworkdayjobs.com/jllcareers
+# disabled (failed 3 runs): https://jll.wd1.myworkdayjobs.com/jllcareers
 # disabled (failed 3 runs): https://jobs.ashbyhq.com/it%20labs
 # disabled (failed 3 runs): https://northhighland.wd1.myworkdayjobs.com/NH_ExternalCareerSite
 # disabled (failed 3 runs): https://pae.wd1.myworkdayjobs.com/Amentum_Careers
