@@ -474,5 +474,5 @@ https://jobs.ashbyhq.com/amplitude
 https://jobs.ashbyhq.com/monticelloam
 https://jobs.lever.co/fehrandpeers
 https://owensminor.wd1.myworkdayjobs.com/OMCareers
-https://slcgov.wd115.myworkdayjobs.com/SLC
+# disabled (failed 3 runs): https://slcgov.wd115.myworkdayjobs.com/SLC
 https://workday.wd5.myworkdayjobs.com/Workday
