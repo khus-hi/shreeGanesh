@@ -476,3 +476,15 @@ https://jobs.lever.co/fehrandpeers
 https://owensminor.wd1.myworkdayjobs.com/OMCareers
 # disabled (failed 3 runs): https://slcgov.wd115.myworkdayjobs.com/SLC
 https://workday.wd5.myworkdayjobs.com/Workday
+https://boards.greenhouse.io/ivxhealthhidden
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
+https://genpact.wd108.myworkdayjobs.com/External_Careers
+https://insulet.wd5.myworkdayjobs.com/insuletcareers
+https://jobs.ashbyhq.com/cohere
+https://jobs.ashbyhq.com/january
+https://jobs.ashbyhq.com/upgrade
+https://jobs.lever.co/jobgether
+https://jobs.lever.co/spineandsportsmed
+https://msd.wd5.myworkdayjobs.com/SearchJobs
+https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
+https://uhaul.wd1.myworkdayjobs.com/UhaulJobs
