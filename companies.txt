@@ -488,3 +488,9 @@ https://jobs.lever.co/spineandsportsmed
 https://msd.wd5.myworkdayjobs.com/SearchJobs
 https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 # disabled (failed 3 runs): https://uhaul.wd1.myworkdayjobs.com/UhaulJobs
+https://boards.greenhouse.io/fedwritersinc
+https://boards.greenhouse.io/westernunion
+https://cnx.wd1.myworkdayjobs.com/external_global
+https://eisneramper.wd1.myworkdayjobs.com/EisnerAmper_External
+https://jobs.lever.co/gopuff
+https://nclh.wd108.myworkdayjobs.com/NCL_Shoreside_Careers
