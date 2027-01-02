@@ -461,10 +461,10 @@ https://boards.greenhouse.io/quberesearchandtechnologies
 # disabled (failed 3 runs): https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
 # disabled (failed 3 runs): https://taskus.wd1.myworkdayjobs.com/Careers
 # disabled (failed 3 runs): https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC
-https://elliottdavis.wd5.myworkdayjobs.com/ED
+# disabled (failed 3 runs): https://elliottdavis.wd5.myworkdayjobs.com/ED
 # disabled (failed 3 runs): https://holmanautogroup.wd1.myworkdayjobs.com/HolmanEnterprisesCareers
 # disabled (failed 3 runs): https://svb.wd5.myworkdayjobs.com/firstcitizensindia
-https://transamerica.wd5.myworkdayjobs.com/US
+# disabled (failed 3 runs): https://transamerica.wd5.myworkdayjobs.com/US
 # disabled (failed 3 runs): https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
 https://jobs.lever.co/wadetrim
 https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers
@@ -473,24 +473,24 @@ https://boards.greenhouse.io/netdocuments
 https://jobs.ashbyhq.com/amplitude
 https://jobs.ashbyhq.com/monticelloam
 https://jobs.lever.co/fehrandpeers
-https://owensminor.wd1.myworkdayjobs.com/OMCareers
+# disabled (failed 3 runs): https://owensminor.wd1.myworkdayjobs.com/OMCareers
 # disabled (failed 3 runs): https://slcgov.wd115.myworkdayjobs.com/SLC
 # disabled (failed 3 runs): https://workday.wd5.myworkdayjobs.com/Workday
 https://boards.greenhouse.io/ivxhealthhidden
-https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
+# disabled (failed 3 runs): https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
 https://genpact.wd108.myworkdayjobs.com/External_Careers
-https://insulet.wd5.myworkdayjobs.com/insuletcareers
+# disabled (failed 3 runs): https://insulet.wd5.myworkdayjobs.com/insuletcareers
 https://jobs.ashbyhq.com/cohere
 https://jobs.ashbyhq.com/january
 https://jobs.ashbyhq.com/upgrade
 https://jobs.lever.co/jobgether
 https://jobs.lever.co/spineandsportsmed
-https://msd.wd5.myworkdayjobs.com/SearchJobs
-https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
+# disabled (failed 3 runs): https://msd.wd5.myworkdayjobs.com/SearchJobs
+# disabled (failed 3 runs): https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 # disabled (failed 3 runs): https://uhaul.wd1.myworkdayjobs.com/UhaulJobs
 https://boards.greenhouse.io/fedwritersinc
 https://boards.greenhouse.io/westernunion
-https://cnx.wd1.myworkdayjobs.com/external_global
-https://eisneramper.wd1.myworkdayjobs.com/EisnerAmper_External
+# disabled (failed 3 runs): https://cnx.wd1.myworkdayjobs.com/external_global
+# disabled (failed 3 runs): https://eisneramper.wd1.myworkdayjobs.com/EisnerAmper_External
 https://jobs.lever.co/gopuff
 https://nclh.wd108.myworkdayjobs.com/NCL_Shoreside_Careers
